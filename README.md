@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `quill` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # quill
 
 **User data exported to CSV without formula injection — proven both ways in CI.**
